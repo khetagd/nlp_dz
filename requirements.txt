@@ -1,0 +1,13 @@
+beautifulsoup4>=4.12
+fastapi>=0.115
+numpy>=1.26
+openai>=1.0
+pandas>=2.2
+pydantic>=2.8
+python-dotenv>=1.0
+pytest>=8.3
+requests>=2.32
+scikit-learn>=1.6
+streamlit>=1.40
+uvicorn>=0.30
+
