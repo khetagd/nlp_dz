@@ -3,7 +3,7 @@ VENV ?= .venv
 PIP := $(VENV)/bin/pip
 PY := $(VENV)/bin/python
 
-.PHONY: setup ingest-data build-index api ui test
+.PHONY: setup ingest-data build-index api ui test docker-build docker-up docker-down docker-logs docker-build-openai-index
 
 setup:
 	$(PYTHON) -m venv $(VENV)
@@ -24,3 +24,18 @@ ui:
 
 test:
 	$(PY) -m pytest -q
+
+docker-build:
+	docker compose build
+
+docker-up:
+	docker compose up --build
+
+docker-down:
+	docker compose down
+
+docker-logs:
+	docker compose logs -f
+
+docker-build-openai-index:
+	docker compose run --rm api python scripts/build_index.py --backend openai
