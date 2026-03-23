@@ -1,0 +1,17 @@
+.git
+.gitignore
+.DS_Store
+.env
+.venv
+.venv/
+.venv_local
+.venv_local/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+*.pyo
+*.pyd
+logs/*.jsonl
+nlp.zip
+docker/*.log
